@@ -4,7 +4,7 @@ Step 1: After you have dBpoweramp installed create a folder somewhere on your ma
 
 Step 2: Open up the application "dBpoweramp Batch Converter"  
   
-Step 3: Select folders you want to convert
+Step 3: Select folders you want to convert and hit the convert button
 
 ![](http://i.imgur.com/Mqo6Fsv.png)
 
