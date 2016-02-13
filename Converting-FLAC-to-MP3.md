@@ -15,7 +15,7 @@ Step 4:  Set converter settings
  - Encoding: "Slow (High Quality)"
  - Output Location: "Dynamic"
      - Change folder to the target folder we created in step 1
-     - Change the dialog next to Dynamic to "[artist]\[album]\[track] - [title]"
+     - Change the dialog next to Dynamic to `[artist]\[album]\[track] - [title]`
 
 ![](http://i.imgur.com/5xDOw6j.png)
 
