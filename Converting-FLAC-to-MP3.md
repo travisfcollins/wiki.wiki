@@ -1,4 +1,4 @@
-NOTE: I would recommend connecting the PC which is doing to converting to the router by a cable.  It will help a lot.
+_NOTE: I would recommend connecting the PC which is doing to converting to the router by a cable.  It will help a lot._
 
 Step 1: After you have dBpoweramp installed create a folder somewhere on your machine to put ther resulting files. (ex: C:\Converted, we will use this as an example in the rest of the steps)
 
